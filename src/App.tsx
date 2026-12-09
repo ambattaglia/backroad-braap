@@ -3,7 +3,6 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  Camera,
   Check,
   ChevronLeft,
   ChevronRight,
@@ -118,7 +117,8 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-copy">
             <div className="eyebrow hero-eyebrow"><span /> ATVS · DIRT BIKES · SNOWMOBILES</div>
-            <h1>Made for the<br /><em>miles outside.</em></h1>
+            <img className="hero-logo" src="/backroad-braap-logo-transparent.png" alt="Backroad Braap — for families who'd rather be riding" />
+            <h1>For families<br /><em>who'd rather<br />be riding</em></h1>
             <p>
               Sweatshirts and pint glasses for dusty ATV trails, dirt bike days, snowmobile mornings, and the people you ride with.
             </p>
@@ -135,10 +135,6 @@ function App() {
               <span>GOOD TIMES DON'T NEED A GPS</span>
             </div>
           </div>
-          <div className="hero-photo" role="img" aria-label="Dirt bike rider kicking up dust on a trail">
-            <div className="photo-caption"><span>01 / 03</span><span>DIRT BIKE DAYS</span></div>
-          </div>
-          <div className="hero-side-note">RIDE YOUR OWN WAY&nbsp; · &nbsp;EST. 2026</div>
         </section>
 
         <section className="benefit-strip" aria-label="Store benefits">
@@ -236,7 +232,7 @@ function App() {
           <div className="story-image" role="img" aria-label="Snowmobiles ready for a winter trail ride" />
           <div className="story-copy">
             <div className="eyebrow">A LITTLE ABOUT US</div>
-            <h2>Less screen time.<br /><em>More trail time.</em></h2>
+            <h2>Braap more,<br /><em>worry less.</em></h2>
             <p>
               Backroad Braap is for ATV adventures, dirt bike days, snowmobile mornings, and the crew that always says “one more loop.” Designed by Ashley Casey for families who'd rather be riding.
             </p>
@@ -271,7 +267,11 @@ function App() {
           </a>
           <p>For families who'd rather be riding.<br />Designed by Ashley Casey.</p>
           <a className="social-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
-            <Camera size={18} />
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle className="instagram-dot" cx="17.5" cy="6.5" r="1" />
+            </svg>
           </a>
         </div>
         <div className="footer-bottom">

@@ -93,14 +93,14 @@ export const collections = [
     name: 'Dirt bike days',
     tag: 'TWO-WHEEL TRAILS',
     image:
-      'https://images.unsplash.com/photo-1542550546-88afdd84b64f?auto=format&fit=crop&w=1000&q=85',
+      'https://images.unsplash.com/photo-1687278346516-17a9f85b0252?auto=format&fit=crop&w=1000&q=85',
     className: 'collection-card--dirtbike',
   },
   {
     name: 'Snowmobile season',
     tag: 'WINTER TRAILS',
     image:
-      'https://images.unsplash.com/photo-1546902480-918a9614dad1?auto=format&fit=crop&w=1000&q=85',
+      'https://images.unsplash.com/photo-1792442720674-d25331b97f02?auto=format&fit=crop&w=1000&q=85',
     className: 'collection-card--snowmobile',
   },
 ]
