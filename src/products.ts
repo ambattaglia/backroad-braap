@@ -6,18 +6,20 @@ export type Product = {
   image: string
   badge?: string
   color: string
+  logoOverlay?: boolean
 }
 
 export const products: Product[] = [
   {
     id: 1,
-    name: 'The Backroad Hoodie',
+    name: 'Backroad Logo Sweatshirt',
     category: 'Apparel',
     price: 58,
     image:
       'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85',
     badge: 'BEST SELLER',
-    color: 'Sand / Black',
+    color: 'Logo print · Sand',
+    logoOverlay: true,
   },
   {
     id: 2,
@@ -66,28 +68,39 @@ export const products: Product[] = [
       'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=85',
     color: 'Trail Tan',
   },
+  {
+    id: 7,
+    name: 'Backroad Pint Glass',
+    category: 'Drinkware',
+    price: 18,
+    image:
+      'https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=800&q=85',
+    badge: 'LOGO SERIES',
+    color: 'Logo print · 16 oz',
+    logoOverlay: true,
+  },
 ]
 
 export const collections = [
   {
-    name: 'Trail-tested layers',
-    tag: 'APPAREL',
+    name: 'ATV trail runs',
+    tag: 'ALL-TERRAIN RIDES',
     image:
-      'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85',
-    className: 'collection-card--apparel',
+      'https://images.unsplash.com/photo-1496521061024-90e1c1221555?auto=format&fit=crop&w=1000&q=85',
+    className: 'collection-card--atv',
   },
   {
-    name: 'Top it off',
-    tag: 'HEADWEAR',
+    name: 'Dirt bike days',
+    tag: 'TWO-WHEEL TRAILS',
     image:
-      'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=1000&q=85',
-    className: 'collection-card--headwear',
+      'https://images.unsplash.com/photo-1542550546-88afdd84b64f?auto=format&fit=crop&w=1000&q=85',
+    className: 'collection-card--dirtbike',
   },
   {
-    name: 'Start ’em young',
-    tag: 'YOUTH GEAR',
+    name: 'Snowmobile season',
+    tag: 'WINTER TRAILS',
     image:
-      'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=85',
-    className: 'collection-card--youth',
+      'https://images.unsplash.com/photo-1546902480-918a9614dad1?auto=format&fit=crop&w=1000&q=85',
+    className: 'collection-card--snowmobile',
   },
 ]

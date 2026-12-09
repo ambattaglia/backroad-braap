@@ -97,6 +97,7 @@ function App() {
           <span className="brand-copy">
             <strong>BACKROAD</strong>
             <b>BRAAP</b>
+            <small>FOR FAMILIES WHO'D RATHER BE RIDING</small>
           </span>
         </a>
 
@@ -116,10 +117,10 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-copy">
-            <div className="eyebrow hero-eyebrow"><span /> FOR FAMILIES WHO'D RATHER BE RIDING</div>
+            <div className="eyebrow hero-eyebrow"><span /> ATVS · DIRT BIKES · SNOWMOBILES</div>
             <h1>Made for the<br /><em>miles outside.</em></h1>
             <p>
-              Good gear for dusty weekends, long trails, and the people you ride them with.
+              Sweatshirts and pint glasses for dusty ATV trails, dirt bike days, snowmobile mornings, and the people you ride with.
             </p>
             <div className="hero-actions">
               <a className="button button-light" href="#shop">
@@ -134,8 +135,8 @@ function App() {
               <span>GOOD TIMES DON'T NEED A GPS</span>
             </div>
           </div>
-          <div className="hero-photo" role="img" aria-label="Motorcycle ready for an open-road adventure">
-            <div className="photo-caption"><span>01 / 03</span><span>THE LONG WAY HOME</span></div>
+          <div className="hero-photo" role="img" aria-label="Dirt bike rider kicking up dust on a trail">
+            <div className="photo-caption"><span>01 / 03</span><span>DIRT BIKE DAYS</span></div>
           </div>
           <div className="hero-side-note">RIDE YOUR OWN WAY&nbsp; · &nbsp;EST. 2026</div>
         </section>
@@ -151,7 +152,7 @@ function App() {
           <div className="section-heading">
             <div>
               <div className="eyebrow">FIND YOUR NEXT FAVORITE</div>
-              <h2>Gear for the <em>ride.</em></h2>
+              <h2>Made for every <em>ride.</em></h2>
             </div>
             <div className="carousel-controls">
               <button onClick={() => scrollCollections(-1)} aria-label="Previous collections"><ChevronLeft size={20} /></button>
@@ -164,7 +165,7 @@ function App() {
                 href="#shop"
                 className={`collection-card ${collection.className}`}
                 key={collection.name}
-                onClick={() => setActiveFilter(index === 1 ? 'Headwear' : index === 2 ? 'Youth' : 'Apparel')}
+                onClick={() => setActiveFilter('All gear')}
               >
                 <img src={collection.image} alt="" loading="lazy" />
                 <div className="collection-shade" />
@@ -186,7 +187,7 @@ function App() {
               <h2>Trail favorites<span className="period">.</span></h2>
             </div>
             <div className="filter-tabs" role="group" aria-label="Filter products">
-              {['All gear', 'Apparel', 'Headwear', 'Youth'].map((filter) => (
+              {['All gear', 'Apparel', 'Headwear', 'Drinkware', 'Youth'].map((filter) => (
                 <button
                   key={filter}
                   className={activeFilter === filter ? 'filter-tab is-active' : 'filter-tab'}
@@ -202,6 +203,14 @@ function App() {
               <article className="product-card" key={product.id}>
                 <div className="product-image-wrap">
                   <img src={product.image} alt={product.name} loading="lazy" />
+                  {product.logoOverlay && (
+                    <img
+                      className={`product-logo product-logo--${product.category.toLowerCase()}`}
+                      src="/backroad-braap-logo-transparent.png"
+                      alt="Backroad Braap logo printed on the product"
+                      loading="lazy"
+                    />
+                  )}
                   {product.badge && <span className="product-badge">{product.badge}</span>}
                   <button className="quick-add" onClick={() => addToCart(product)} aria-label={`Add ${product.name} to cart`}>
                     <Plus size={19} />
@@ -224,12 +233,12 @@ function App() {
         </section>
 
         <section className="story-banner" id="story">
-          <div className="story-image" role="img" aria-label="A motorcycle parked beside a trail" />
+          <div className="story-image" role="img" aria-label="Snowmobiles ready for a winter trail ride" />
           <div className="story-copy">
             <div className="eyebrow">A LITTLE ABOUT US</div>
             <h2>Less screen time.<br /><em>More trail time.</em></h2>
             <p>
-              Backroad Braap is for the early starts, the dusty trucks, and the crew that always says “one more loop.” Designed and dreamed up by Ashley Casey.
+              Backroad Braap is for ATV adventures, dirt bike days, snowmobile mornings, and the crew that always says “one more loop.” Designed by Ashley Casey for families who'd rather be riding.
             </p>
             <a className="text-link" href="#newsletter">Come ride with us <ArrowRight size={15} /></a>
             <span className="story-stamp">BACKROAD<br />BRAAP<br /><small>EST. 2026</small></span>
@@ -255,7 +264,10 @@ function App() {
         <div className="footer-main">
           <a className="brand footer-brand" href="#home" aria-label="Backroad Braap home">
             <img src="/backroad-braap-logo.png" alt="" className="brand-logo" />
-            <span className="brand-copy"><strong>BACKROAD</strong><b>BRAAP</b></span>
+            <span className="brand-copy">
+              <strong>BACKROAD</strong><b>BRAAP</b>
+              <small>FOR FAMILIES WHO'D RATHER BE RIDING</small>
+            </span>
           </a>
           <p>For families who'd rather be riding.<br />Designed by Ashley Casey.</p>
           <a className="social-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
