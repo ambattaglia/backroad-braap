@@ -16,6 +16,9 @@ import {
 } from 'lucide-react'
 import { collections, products, type Product } from './products'
 
+const logoPath = `${import.meta.env.BASE_URL}backroad-braap-logo.png`
+const transparentLogoPath = `${import.meta.env.BASE_URL}backroad-braap-logo-transparent.png`
+
 type CartLine = {
   product: Product
   quantity: number
@@ -92,7 +95,7 @@ function App() {
 
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Backroad Braap home">
-          <img src="/backroad-braap-logo.png" alt="" className="brand-logo" />
+          <img src={logoPath} alt="" className="brand-logo" />
           <span className="brand-copy">
             <strong>BACKROAD</strong>
             <b>BRAAP</b>
@@ -117,7 +120,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-copy">
             <div className="eyebrow hero-eyebrow"><span /> ATVS · DIRT BIKES · SNOWMOBILES</div>
-            <img className="hero-logo" src="/backroad-braap-logo-transparent.png" alt="Backroad Braap — for families who'd rather be riding" />
+            <img className="hero-logo" src={transparentLogoPath} alt="Backroad Braap — for families who'd rather be riding" />
             <h1>For families<br /><em>who'd rather<br />be riding</em></h1>
             <p>
               Sweatshirts and pint glasses for dusty ATV trails, dirt bike days, snowmobile mornings, and the people you ride with.
@@ -202,7 +205,7 @@ function App() {
                   {product.logoOverlay && (
                     <img
                       className={`product-logo product-logo--${product.category.toLowerCase()}`}
-                      src="/backroad-braap-logo-transparent.png"
+                      src={transparentLogoPath}
                       alt="Backroad Braap logo printed on the product"
                       loading="lazy"
                     />
@@ -259,7 +262,7 @@ function App() {
       <footer className="site-footer">
         <div className="footer-main">
           <a className="brand footer-brand" href="#home" aria-label="Backroad Braap home">
-            <img src="/backroad-braap-logo.png" alt="" className="brand-logo" />
+            <img src={logoPath} alt="" className="brand-logo" />
             <span className="brand-copy">
               <strong>BACKROAD</strong><b>BRAAP</b>
               <small>FOR FAMILIES WHO'D RATHER BE RIDING</small>
