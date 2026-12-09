@@ -87,22 +87,7 @@ function App() {
 
   return (
     <div className="storefront">
-      <div className="announcement">
-        <span>FREE SHIPPING ON ORDERS OVER $100</span>
-        <span className="announcement-divider">✳</span>
-        <span>BUILT FOR THE BACKROADS</span>
-      </div>
-
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="Backroad Braap home">
-          <img src={logoPath} alt="" className="brand-logo" />
-          <span className="brand-copy">
-            <strong>BACKROAD</strong>
-            <b>BRAAP</b>
-            <small>FOR FAMILIES WHO'D RATHER BE RIDING</small>
-          </span>
-        </a>
-
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#shop">Shop all</a>
           <a href="#collections">Collections</a>
@@ -110,7 +95,7 @@ function App() {
         </nav>
 
         <button className="cart-button" onClick={openCart} aria-label={`Open cart, ${cartCount} items`}>
-          <ShoppingBag size={19} strokeWidth={1.8} />
+          <ShoppingBag size={23} strokeWidth={1.8} />
           <span>Cart</span>
           <span className="cart-count">{cartCount}</span>
         </button>
@@ -119,18 +104,17 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-copy">
-            <div className="eyebrow hero-eyebrow"><span /> ATVS · DIRT BIKES · SNOWMOBILES</div>
-            <img className="hero-logo" src={transparentLogoPath} alt="Backroad Braap — for families who'd rather be riding" />
-            <h1>For families<br /><em>who'd rather<br />be riding</em></h1>
+            <div className="eyebrow hero-eyebrow">ATVS · DIRT BIKES · SNOWMOBILES</div>
+            <div className="hero-lockup">
+              <img className="hero-logo" src={transparentLogoPath} alt="Backroad Braap — for families who'd rather be riding" />
+              <h1>For families<br /><em>who'd rather<br />be riding</em></h1>
+            </div>
             <p>
               Sweatshirts and pint glasses for dusty ATV trails, dirt bike days, snowmobile mornings, and the people you ride with.
             </p>
             <div className="hero-actions">
               <a className="button button-light" href="#shop">
                 Shop the collection <ArrowUpRight size={17} />
-              </a>
-              <a className="text-link hero-story-link" href="#story">
-                Meet Backroad Braap <ArrowRight size={15} />
               </a>
             </div>
             <div className="hero-note">
@@ -141,7 +125,6 @@ function App() {
         </section>
 
         <section className="benefit-strip" aria-label="Store benefits">
-          <div><Truck size={19} /><span>Free shipping over $100</span></div>
           <div><ShieldCheck size={19} /><span>Good gear. No fuss.</span></div>
           <div><CreditCard size={19} /><span>Secure card checkout</span></div>
           <div><span className="benefit-star">✳</span><span>Family-owned spirit</span></div>
